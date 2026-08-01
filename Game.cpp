@@ -69,9 +69,7 @@ void Stroka(){
 	cout<<endl;
 }
 int New_game(){
-	for(int i=0;i<s.length();i++){   // выделяем массив под слово
-		slovo[i]='_';
-	}
+	slovo = string(s.length(), '_');
 	
 	cout<<"Zamenite pustie mesta na bukvi: --->>   "; 
 	Stroka();
